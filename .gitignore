@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Django logs
+*.log
+
+# SQLite database (optional — remove if you want to commit DB)
+db.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# Python package build artifacts
+build/
+dist/
+*.egg-info/
+
+# Node modules (for React frontend later)
+node_modules/
+dist/
